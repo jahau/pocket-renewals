@@ -1,0 +1,6 @@
+# LF everywhere so builds and golden files are identical on every platform.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary
+*.webp binary
