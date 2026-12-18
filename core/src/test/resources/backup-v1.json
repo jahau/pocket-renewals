@@ -1,0 +1,66 @@
+{
+    "format": "pocket-renewals-backup",
+    "schemaVersion": 1,
+    "exportedAt": "2026-12-18T10:15:30Z",
+    "appVersion": "0.1.0",
+    "categories": [
+        {
+            "id": 1,
+            "name": "Streaming"
+        },
+        {
+            "id": 2,
+            "name": "Jäsenyydet"
+        }
+    ],
+    "subscriptions": [
+        {
+            "id": 1,
+            "name": "Video service",
+            "kind": "SUBSCRIPTION",
+            "amount": "12.99",
+            "currency": "EUR",
+            "intervalCount": 1,
+            "intervalUnit": "MONTHS",
+            "firstRenewal": "2026-01-31",
+            "endDate": null,
+            "categoryId": 1,
+            "notes": "Family plan",
+            "reminderDaysBefore": 3,
+            "active": true
+        },
+        {
+            "id": 2,
+            "name": "Sports club",
+            "kind": "MEMBERSHIP",
+            "amount": "4800",
+            "currency": "JPY",
+            "intervalCount": 6,
+            "intervalUnit": "MONTHS",
+            "firstRenewal": "2024-02-29",
+            "endDate": "2027-08-31",
+            "categoryId": 2,
+            "notes": "",
+            "reminderDaysBefore": null,
+            "active": false
+        },
+        {
+            "id": 5,
+            "name": "Cloud",
+            "kind": "SUBSCRIPTION",
+            "amount": "12.005",
+            "currency": "KWD",
+            "intervalCount": 10,
+            "intervalUnit": "DAYS",
+            "firstRenewal": "2026-12-01",
+            "endDate": null,
+            "categoryId": null,
+            "notes": "",
+            "reminderDaysBefore": null,
+            "active": true
+        }
+    ],
+    "settings": {
+        "reminderTime": "08:30"
+    }
+}
