@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Pocket Renewals</string>
+
+    <!-- Navigation and titles -->
+    <string name="title_subscriptions">Subscriptions</string>
+    <string name="title_calendar">Calendar</string>
+    <string name="title_summary">Spending</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_new_subscription">New record</string>
+    <string name="title_edit_subscription">Edit record</string>
+
+    <!-- Actions -->
+    <string name="action_add">Add record</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_back">Back</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_replace">Replace all</string>
+    <string name="action_new_category">New category</string>
+    <string name="action_rename_named">Rename %1$s</string>
+    <string name="action_delete_named">Delete %1$s</string>
+    <string name="action_previous_month">Previous month</string>
+    <string name="action_next_month">Next month</string>
+    <string name="action_notification_settings">Notification settings</string>
+    <string name="action_export">Export backup</string>
+    <string name="action_restore">Restore backup</string>
+
+    <!-- List -->
+    <string name="search_hint">Search name, notes or category</string>
+    <string name="filter_all">All</string>
+    <string name="empty_subscriptions">No subscriptions or memberships yet. Tap + to add your first one.</string>
+    <string name="empty_search">Nothing matches your search.</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_ended">Ended</string>
+    <string name="next_renewal">Next: %1$s</string>
+    <string name="reminder_on">Reminder on</string>
+
+    <!-- Record kinds and intervals -->
+    <string name="kind_subscription">Subscription</string>
+    <string name="kind_membership">Membership</string>
+    <string name="interval_monthly">Monthly</string>
+    <string name="interval_yearly">Yearly</string>
+    <string name="interval_custom">Custom</string>
+    <plurals name="interval_every_days">
+        <item quantity="one">Every day</item>
+        <item quantity="other">Every %1$d days</item>
+    </plurals>
+    <plurals name="interval_every_weeks">
+        <item quantity="one">Every week</item>
+        <item quantity="other">Every %1$d weeks</item>
+    </plurals>
+    <plurals name="interval_every_months">
+        <item quantity="one">Every month</item>
+        <item quantity="other">Every %1$d months</item>
+    </plurals>
+    <plurals name="interval_every_years">
+        <item quantity="one">Every year</item>
+        <item quantity="other">Every %1$d years</item>
+    </plurals>
+    <string name="unit_days">days</string>
+    <string name="unit_weeks">weeks</string>
+    <string name="unit_months">months</string>
+    <string name="unit_years">years</string>
+
+    <!-- Edit form -->
+    <string name="field_name">Name</string>
+    <string name="field_amount">Price</string>
+    <string name="field_currency">Currency</string>
+    <string name="field_interval">Renews</string>
+    <string name="field_every">Every</string>
+    <string name="field_unit">Unit</string>
+    <string name="field_first_renewal">Renewal date</string>
+    <string name="field_first_renewal_help">Renewals repeat from this date. A renewal on the 31st moves to the last day of shorter months.</string>
+    <string name="field_end_date">Ends on (optional)</string>
+    <string name="field_end_date_help">No renewals after this date.</string>
+    <string name="no_end_date">No end date</string>
+    <string name="field_category">Category</string>
+    <string name="field_category_name">Category name</string>
+    <string name="no_category">No category</string>
+    <string name="field_reminder">Remind me</string>
+    <string name="field_reminder_days">Days before renewal</string>
+    <string name="field_reminder_days_help">0 reminds you on the renewal day.</string>
+    <string name="field_notes">Notes</string>
+    <string name="field_active">Active</string>
+    <string name="field_active_help">Paused records are kept but have no renewals, totals or reminders.</string>
+    <string name="error_name_empty">Enter a name.</string>
+    <string name="error_too_long">Maximum length: %1$d.</string>
+    <string name="error_amount_empty">Enter a price.</string>
+    <string name="error_amount_invalid">Enter a number, for example 12.99.</string>
+    <string name="error_amount_decimals">Too many decimals for this currency.</string>
+    <string name="error_amount_too_large">The price is too large.</string>
+    <string name="error_currency">Use a three-letter ISO code, for example EUR.</string>
+    <string name="error_interval">Enter a whole number from 1 to 1000.</string>
+    <string name="error_end_before_first">The end date is before the renewal date.</string>
+    <string name="error_reminder_days">Use a value from 0 to %1$d.</string>
+    <string name="error_not_found">This record no longer exists.</string>
+    <string name="delete_title">Delete record?</string>
+    <string name="delete_text">%1$s will be deleted from this device.</string>
+
+    <!-- Calendar -->
+    <string name="calendar_no_renewals">No renewals this month.</string>
+    <string name="calendar_month_total">Month total: %1$s</string>
+    <plurals name="renewal_count">
+        <item quantity="one">%1$d renewal</item>
+        <item quantity="other">%1$d renewals</item>
+    </plurals>
+
+    <!-- Spending -->
+    <string name="summary_month">Due in %1$s</string>
+    <string name="summary_year">Due in %1$d</string>
+    <string name="summary_average">Average per month</string>
+    <string name="summary_nothing">Nothing due.</string>
+    <plurals name="summary_active_count">
+        <item quantity="one">Based on %1$d active record</item>
+        <item quantity="other">Based on %1$d active records</item>
+    </plurals>
+    <string name="summary_no_conversion">Each currency is totalled separately. Amounts are never converted between currencies.</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="theme_system">Follow system</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_language_note">The app uses your device language (English or Finnish). On Android 13 and later you can choose a language for this app in the system settings.</string>
+    <string name="settings_reminders">Reminders</string>
+    <string name="reminder_time">Reminder time</string>
+    <string name="notifications_allowed">Notifications are allowed.</string>
+    <string name="notifications_blocked">Notifications are turned off for this app, so reminders cannot be shown.</string>
+    <string name="reminder_limits">Reminders are scheduled with Android\'s WorkManager and may arrive late when the phone is in battery-saving or Doze mode. Check renewals that matter in the calendar as well.</string>
+    <string name="settings_categories">Categories</string>
+    <string name="categories_empty">No categories yet.</string>
+    <string name="rename_category">Rename category</string>
+    <string name="delete_category_title">Delete category?</string>
+    <string name="delete_category_text">Records in %1$s are kept without a category.</string>
+    <string name="settings_backup">Backup</string>
+    <string name="backup_description">Save all records to a JSON file you choose, or restore them from one. Android system backup is turned off for this app, so this is the way to move your data to a new phone.</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="privacy_summary">Everything stays on this device. The app has no account, no network access, no ads and no analytics, and it never asks for bank details.</string>
+    <string name="settings_about">About</string>
+    <string name="about_text">Pocket Renewals %1$s, open source under the MIT licence.</string>
+    <string name="about_source">Source code: github.com/jahau/pocket-renewals</string>
+
+    <!-- Backup -->
+    <string name="export_warning_title">The backup contains personal financial information</string>
+    <string name="export_warning_text">The file lists your subscriptions, prices, dates, categories and notes in plain, unencrypted text. Anyone who can open the file can read them. Save it somewhere only you can access and do not share it.</string>
+    <string name="restore_title">Replace all records?</string>
+    <plurals name="restore_text_backup">
+        <item quantity="one">The backup contains %1$d record.</item>
+        <item quantity="other">The backup contains %1$d records.</item>
+    </plurals>
+    <plurals name="restore_text_current">
+        <item quantity="one">The %1$d record now on this device and all categories will be replaced. This cannot be undone.</item>
+        <item quantity="other">The %1$d records now on this device and all categories will be replaced. This cannot be undone.</item>
+    </plurals>
+    <plurals name="backup_exported">
+        <item quantity="one">Backup saved (%1$d record).</item>
+        <item quantity="other">Backup saved (%1$d records).</item>
+    </plurals>
+    <plurals name="backup_restored">
+        <item quantity="one">Restored %1$d record.</item>
+        <item quantity="other">Restored %1$d records.</item>
+    </plurals>
+    <string name="backup_failed_title">Backup or restore failed</string>
+    <string name="backup_error_io">The file could not be read or written. Nothing was changed.</string>
+    <string name="backup_error_too_large">The file is too large to be a Pocket Renewals backup. Nothing was changed.</string>
+    <string name="backup_error_not_backup">This file is not a Pocket Renewals backup. Nothing was changed.</string>
+    <string name="backup_error_newer">This backup was made by a newer version of the app. Update the app and try again. Nothing was changed.</string>
+    <string name="backup_error_invalid">The backup is damaged or contains invalid values. Nothing was changed.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Renewal reminders</string>
+    <string name="notification_channel_description">Reminders before subscriptions and memberships renew</string>
+    <string name="notification_renews_today">Renews today</string>
+    <string name="notification_renews_tomorrow">Renews tomorrow</string>
+    <plurals name="notification_renews_in_days">
+        <item quantity="one">Renews in %1$d day</item>
+        <item quantity="other">Renews in %1$d days</item>
+    </plurals>
+    <string name="notification_text">%1$s (%2$s): %3$s</string>
+</resources>
