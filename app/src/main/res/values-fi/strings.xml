@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation and titles -->
+    <string name="title_subscriptions">Tilaukset</string>
+    <string name="title_calendar">Kalenteri</string>
+    <string name="title_summary">Kulut</string>
+    <string name="title_settings">Asetukset</string>
+    <string name="title_new_subscription">Uusi tilaus</string>
+    <string name="title_edit_subscription">Muokkaa tilausta</string>
+
+    <!-- Actions -->
+    <string name="action_add">Lisää tilaus</string>
+    <string name="action_clear_search">Tyhjennä haku</string>
+    <string name="action_back">Takaisin</string>
+    <string name="action_delete">Poista</string>
+    <string name="action_save">Tallenna</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Peruuta</string>
+    <string name="action_clear">Tyhjennä</string>
+    <string name="action_continue">Jatka</string>
+    <string name="action_replace">Korvaa kaikki</string>
+    <string name="action_new_category">Uusi luokka</string>
+    <string name="action_rename_named">Nimeä uudelleen: %1$s</string>
+    <string name="action_delete_named">Poista: %1$s</string>
+    <string name="action_previous_month">Edellinen kuukausi</string>
+    <string name="action_next_month">Seuraava kuukausi</string>
+    <string name="action_notification_settings">Ilmoitusasetukset</string>
+    <string name="action_export">Vie varmuuskopio</string>
+    <string name="action_restore">Palauta varmuuskopio</string>
+
+    <!-- List -->
+    <string name="search_hint">Hae nimellä, muistiinpanoista tai luokasta</string>
+    <string name="filter_all">Kaikki</string>
+    <string name="empty_subscriptions">Ei vielä tilauksia tai jäsenyyksiä. Lisää ensimmäinen napauttamalla +.</string>
+    <string name="empty_search">Haulla ei löytynyt mitään.</string>
+    <string name="status_paused">Keskeytetty</string>
+    <string name="status_ended">Päättynyt</string>
+    <string name="next_renewal">Seuraava: %1$s</string>
+    <string name="reminder_on">Muistutus päällä</string>
+
+    <!-- Record kinds and intervals -->
+    <string name="kind_subscription">Tilaus</string>
+    <string name="kind_membership">Jäsenyys</string>
+    <string name="interval_monthly">Kuukausittain</string>
+    <string name="interval_yearly">Vuosittain</string>
+    <string name="interval_custom">Muu väli</string>
+    <plurals name="interval_every_days">
+        <item quantity="one">Joka päivä</item>
+        <item quantity="other">%1$d päivän välein</item>
+    </plurals>
+    <plurals name="interval_every_weeks">
+        <item quantity="one">Joka viikko</item>
+        <item quantity="other">%1$d viikon välein</item>
+    </plurals>
+    <plurals name="interval_every_months">
+        <item quantity="one">Joka kuukausi</item>
+        <item quantity="other">%1$d kuukauden välein</item>
+    </plurals>
+    <plurals name="interval_every_years">
+        <item quantity="one">Joka vuosi</item>
+        <item quantity="other">%1$d vuoden välein</item>
+    </plurals>
+    <string name="unit_days">päivää</string>
+    <string name="unit_weeks">viikkoa</string>
+    <string name="unit_months">kuukautta</string>
+    <string name="unit_years">vuotta</string>
+
+    <!-- Edit form -->
+    <string name="field_name">Nimi</string>
+    <string name="field_amount">Hinta</string>
+    <string name="field_currency">Valuutta</string>
+    <string name="field_interval">Uusiutuu</string>
+    <string name="field_every">Välein</string>
+    <string name="field_unit">Yksikkö</string>
+    <string name="field_first_renewal">Uusiutumispäivä</string>
+    <string name="field_first_renewal_help">Uusiutumiset toistuvat tästä päivästä alkaen. Kuun 31. päivän uusiutuminen siirtyy lyhyempinä kuukausina kuun viimeiselle päivälle.</string>
+    <string name="field_end_date">Päättyy (valinnainen)</string>
+    <string name="field_end_date_help">Tämän päivän jälkeen ei uusiutumisia.</string>
+    <string name="no_end_date">Ei päättymispäivää</string>
+    <string name="field_category">Luokka</string>
+    <string name="field_category_name">Luokan nimi</string>
+    <string name="no_category">Ei luokkaa</string>
+    <string name="field_reminder">Muistuta minua</string>
+    <string name="field_reminder_days">Päivää ennen uusiutumista</string>
+    <string name="field_reminder_days_help">0 muistuttaa uusiutumispäivänä.</string>
+    <string name="field_notes">Muistiinpanot</string>
+    <string name="field_active">Aktiivinen</string>
+    <string name="field_active_help">Keskeytetyt tiedot säilyvät, mutta niistä ei tule uusiutumisia, summia eikä muistutuksia.</string>
+    <string name="error_name_empty">Anna nimi.</string>
+    <string name="error_too_long">Enimmäispituus: %1$d.</string>
+    <string name="error_amount_empty">Anna hinta.</string>
+    <string name="error_amount_invalid">Anna luku, esimerkiksi 12,99.</string>
+    <string name="error_amount_decimals">Liikaa desimaaleja tälle valuutalle.</string>
+    <string name="error_amount_too_large">Hinta on liian suuri.</string>
+    <string name="error_currency">Käytä kolmikirjaimista ISO-koodia, esimerkiksi EUR.</string>
+    <string name="error_interval">Anna kokonaisluku väliltä 1–1000.</string>
+    <string name="error_end_before_first">Päättymispäivä on ennen uusiutumispäivää.</string>
+    <string name="error_reminder_days">Sallittu arvo: 0–%1$d.</string>
+    <string name="error_not_found">Tätä tietoa ei enää ole.</string>
+    <string name="delete_title">Poistetaanko tieto?</string>
+    <string name="delete_text">%1$s poistetaan tästä laitteesta.</string>
+
+    <!-- Calendar -->
+    <string name="calendar_no_renewals">Ei uusiutumisia tässä kuussa.</string>
+    <string name="calendar_month_total">Kuukauden summa: %1$s</string>
+    <plurals name="renewal_count">
+        <item quantity="one">%1$d uusiutuminen</item>
+        <item quantity="other">%1$d uusiutumista</item>
+    </plurals>
+
+    <!-- Spending -->
+    <string name="summary_month">Erääntyy: %1$s</string>
+    <string name="summary_year">Erääntyy vuonna %1$d</string>
+    <string name="summary_average">Keskimäärin kuukaudessa</string>
+    <string name="summary_nothing">Ei erääntyviä maksuja.</string>
+    <plurals name="summary_active_count">
+        <item quantity="one">Laskettu %1$d aktiivisesta tiedosta</item>
+        <item quantity="other">Laskettu %1$d aktiivisesta tiedosta</item>
+    </plurals>
+    <string name="summary_no_conversion">Jokainen valuutta lasketaan yhteen erikseen. Summia ei koskaan muunneta valuutasta toiseen.</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Ulkoasu</string>
+    <string name="theme_system">Järjestelmän mukaan</string>
+    <string name="theme_light">Vaalea</string>
+    <string name="theme_dark">Tumma</string>
+    <string name="settings_language_note">Sovellus käyttää laitteen kieltä (suomi tai englanti). Android 13:ssa ja uudemmissa voit valita sovelluksen kielen järjestelmän asetuksista.</string>
+    <string name="settings_reminders">Muistutukset</string>
+    <string name="reminder_time">Muistutuksen kellonaika</string>
+    <string name="notifications_allowed">Ilmoitukset ovat sallittuja.</string>
+    <string name="notifications_blocked">Ilmoitukset on poistettu käytöstä tältä sovellukselta, joten muistutuksia ei voida näyttää.</string>
+    <string name="reminder_limits">Muistutukset ajastetaan Androidin WorkManagerilla, ja ne voivat tulla myöhässä, kun puhelin on virransäästö- tai Doze-tilassa. Tarkista tärkeät uusiutumiset myös kalenterista.</string>
+    <string name="settings_categories">Luokat</string>
+    <string name="categories_empty">Ei vielä luokkia.</string>
+    <string name="rename_category">Nimeä luokka uudelleen</string>
+    <string name="delete_category_title">Poistetaanko luokka?</string>
+    <string name="delete_category_text">Luokan %1$s tiedot säilyvät ilman luokkaa.</string>
+    <string name="settings_backup">Varmuuskopio</string>
+    <string name="backup_description">Tallenna kaikki tiedot valitsemaasi JSON-tiedostoon tai palauta ne sellaisesta. Androidin järjestelmävarmuuskopiointi on tältä sovellukselta pois päältä, joten tällä tavalla siirrät tiedot uuteen puhelimeen.</string>
+    <string name="settings_privacy">Tietosuoja</string>
+    <string name="privacy_summary">Kaikki tiedot pysyvät tässä laitteessa. Sovelluksessa ei ole käyttäjätiliä, verkkoyhteyttä, mainoksia eikä analytiikkaa, eikä se koskaan kysy pankkitietoja.</string>
+    <string name="settings_about">Tietoja</string>
+    <string name="about_text">Pocket Renewals %1$s, avointa lähdekoodia MIT-lisenssillä.</string>
+    <string name="about_source">Lähdekoodi: github.com/jahau/pocket-renewals</string>
+
+    <!-- Backup -->
+    <string name="export_warning_title">Varmuuskopio sisältää henkilökohtaisia taloustietoja</string>
+    <string name="export_warning_text">Tiedostossa ovat tilauksesi, hinnat, päivämäärät, luokat ja muistiinpanot salaamattomana tekstinä. Kuka tahansa tiedoston avaava voi lukea ne. Tallenna se paikkaan, johon vain sinulla on pääsy, äläkä jaa sitä.</string>
+    <string name="restore_title">Korvataanko kaikki tiedot?</string>
+    <plurals name="restore_text_backup">
+        <item quantity="one">Varmuuskopiossa on %1$d tieto.</item>
+        <item quantity="other">Varmuuskopiossa on %1$d tietoa.</item>
+    </plurals>
+    <plurals name="restore_text_current">
+        <item quantity="one">Laitteessa nyt oleva %1$d tieto ja kaikki luokat korvataan. Tätä ei voi perua.</item>
+        <item quantity="other">Laitteessa nyt olevat %1$d tietoa ja kaikki luokat korvataan. Tätä ei voi perua.</item>
+    </plurals>
+    <plurals name="backup_exported">
+        <item quantity="one">Varmuuskopio tallennettu (%1$d tieto).</item>
+        <item quantity="other">Varmuuskopio tallennettu (%1$d tietoa).</item>
+    </plurals>
+    <plurals name="backup_restored">
+        <item quantity="one">Palautettiin %1$d tieto.</item>
+        <item quantity="other">Palautettiin %1$d tietoa.</item>
+    </plurals>
+    <string name="backup_failed_title">Varmuuskopiointi tai palautus epäonnistui</string>
+    <string name="backup_error_io">Tiedostoa ei voitu lukea tai kirjoittaa. Mitään ei muutettu.</string>
+    <string name="backup_error_too_large">Tiedosto on liian suuri ollakseen Pocket Renewals -varmuuskopio. Mitään ei muutettu.</string>
+    <string name="backup_error_not_backup">Tiedosto ei ole Pocket Renewals -varmuuskopio. Mitään ei muutettu.</string>
+    <string name="backup_error_newer">Varmuuskopio on tehty sovelluksen uudemmalla versiolla. Päivitä sovellus ja yritä uudelleen. Mitään ei muutettu.</string>
+    <string name="backup_error_invalid">Varmuuskopio on vioittunut tai sisältää virheellisiä arvoja. Mitään ei muutettu.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Uusiutumismuistutukset</string>
+    <string name="notification_channel_description">Muistutukset ennen tilausten ja jäsenyyksien uusiutumista</string>
+    <string name="notification_renews_today">Uusiutuu tänään</string>
+    <string name="notification_renews_tomorrow">Uusiutuu huomenna</string>
+    <plurals name="notification_renews_in_days">
+        <item quantity="one">Uusiutuu %1$d päivän kuluttua</item>
+        <item quantity="other">Uusiutuu %1$d päivän kuluttua</item>
+    </plurals>
+    <string name="notification_text">%1$s (%2$s): %3$s</string>
+</resources>
