@@ -1,0 +1,15 @@
+Pocket Renewals keeps track of your subscriptions, memberships and other recurring payments, entirely on your phone.
+
+* Monthly, yearly and custom intervals (every N days, weeks, months or years)
+* Correct month-end and leap-year handling: a renewal on the 31st falls on the last day of shorter months and returns to the 31st
+* Calendar of upcoming renewals
+* What is due this month and this year, and the average cost per month
+* Multiple currencies, totalled separately and never converted
+* Reminder notifications a chosen number of days before a renewal
+* Categories and search
+* JSON backup and restore through the system file picker
+* English and Finnish, light and dark theme
+
+Privacy: no account, no bank credentials, no ads, no analytics and no network access at all. Android cloud backup is turned off for the app's data; exported backups are plain JSON files that you control.
+
+Reminders use Android's WorkManager and can arrive late when the phone is in Doze or battery-saving mode.

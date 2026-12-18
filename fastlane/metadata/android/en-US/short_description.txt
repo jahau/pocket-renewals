@@ -1,0 +1,1 @@
+Offline tracker for subscriptions, memberships and renewal reminders
