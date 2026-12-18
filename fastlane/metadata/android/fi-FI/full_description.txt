@@ -1,0 +1,15 @@
+Pocket Renewals pitää kirjaa tilauksistasi, jäsenyyksistäsi ja muista toistuvista maksuista kokonaan puhelimessasi.
+
+* Kuukausittaiset, vuosittaiset ja muut välit (N päivän, viikon, kuukauden tai vuoden välein)
+* Kuunvaihteet ja karkausvuodet oikein: kuun 31. päivän uusiutuminen siirtyy lyhyempinä kuukausina kuun viimeiselle päivälle ja palaa sitten 31. päivään
+* Tulevien uusiutumisten kalenteri
+* Tämän kuun ja vuoden erääntyvät maksut sekä keskimääräinen kuukausikulu
+* Useita valuuttoja, jotka lasketaan yhteen erikseen eikä niitä koskaan muunneta
+* Muistutusilmoitukset valitun määrän päiviä ennen uusiutumista
+* Luokat ja haku
+* JSON-varmuuskopio ja palautus järjestelmän tiedostovalitsimen kautta
+* Suomi ja englanti, vaalea ja tumma teema
+
+Tietosuoja: ei käyttäjätiliä, ei pankkitunnuksia, ei mainoksia, ei analytiikkaa eikä lainkaan verkkoyhteyttä. Androidin pilvivarmuuskopiointi on sovelluksen tiedoilta pois päältä; viedyt varmuuskopiot ovat omassa hallinnassasi olevia JSON-tiedostoja.
+
+Muistutukset ajastetaan Androidin WorkManagerilla, ja ne voivat tulla myöhässä, kun puhelin on Doze- tai virransäästötilassa.
