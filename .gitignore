@@ -1,0 +1,19 @@
+# Gradle and build output
+.gradle/
+build/
+.kotlin/
+out/
+local.properties
+
+# Signing material must never be committed (see docs/signed-release.md)
+*.jks
+*.keystore
+keystore.properties
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+captures/
