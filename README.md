@@ -90,9 +90,11 @@ Always check renewals that matter in the calendar too.
 
 ## Install
 
-There is no published release or app-store listing yet. Build an APK from source (below) and
-install it with `adb install`. Release signing is documented in
-[docs/signed-release.md](docs/signed-release.md).
+[Release v0.1.0](https://github.com/jahau/pocket-renewals/releases/tag/v0.1.0) is source only:
+no APK is attached yet, because an installable APK has to be signed with the release key, and
+the app is not in an app store. Build an APK from source (below) and install it with
+`adb install`. Release signing is documented in [docs/signed-release.md](docs/signed-release.md);
+the [release notes](docs/release-notes/v0.1.0.md) list what the release contains and its limits.
 
 Requires Android 8.0 (API 26) or later.
 

@@ -7,9 +7,14 @@ All notable changes are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-18
+
+First release. Source only: no APK is attached; see
+[docs/release-notes/v0.1.0.md](docs/release-notes/v0.1.0.md).
+
 ### Added
 
-- First version of the app (0.1.0, not yet released): subscription and membership records with
+- First version of the app: subscription and membership records with
   price, ISO 4217 currency, monthly, yearly or custom (days, weeks, months, years) intervals,
   renewal and end dates, categories, notes and a paused state.
 - `core` module without Android dependencies: anchor-based recurrence with month-end and leap-year
@@ -28,3 +33,6 @@ All notable changes are documented here. The format follows
   unsigned release builds and an aggregate `ci` check.
 - Documentation: privacy, recurrence and money rules, backup format, signed-release guidance and a
   dependency, licence and F-Droid review.
+
+[Unreleased]: https://github.com/jahau/pocket-renewals/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/jahau/pocket-renewals/releases/tag/v0.1.0
