@@ -1,6 +1,7 @@
 # Pocket Renewals
 
 [![CI](https://github.com/jahau/pocket-renewals/actions/workflows/ci.yml/badge.svg)](https://github.com/jahau/pocket-renewals/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/jahau/pocket-renewals)](https://github.com/jahau/pocket-renewals/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 An offline Android app (Kotlin, Jetpack Compose, Room, WorkManager) for keeping track of personal
